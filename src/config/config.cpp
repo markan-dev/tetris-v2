@@ -23,7 +23,7 @@ const Config config{
             '3', // hold
         },
         {
-            // GRAPHIC ENGINE
+            // UI
             {
                 // MAIN
                 Ui::ColorName::black, // background color
