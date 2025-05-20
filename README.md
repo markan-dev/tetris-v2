@@ -6,7 +6,7 @@
 
 ## Configuring
 
-[Here](src/config/config.cpp) you can customize various parameters of the game, such as `colors`, `controls`, and `UI` settings.
+In the [config file](src/config/config.cpp) you can customize various parameters of the game, such as `colors`, `controls`, and `UI` settings.
 
 ## Prerequisites
 
