@@ -4,6 +4,8 @@
 
 **tetris_v2** is a `Tetris` game implemented in `C++`, featuring two distinct `UI` implementations: one for a `console` environment and another for a `HUB75 64x64 LED Matrix` display.
 
+![showcase](examples/showcase.gif)
+
 ## Configuring
 
 In the [config file](src/config/config.cpp) you can customize various parameters of the game, such as `colors`, `controls`, and `UI` settings.
