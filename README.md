@@ -1,14 +1,17 @@
-# tetris_v2
+# Tetris V2
 
 ## Overview
 
-**tetris_v2** is a `Tetris` game implemented in `C++`, featuring two distinct `UI` implementations: one for a `console` environment and another for a `HUB75 64x64 LED Matrix` display.
-
 ![showcase](examples/showcase.gif)
+
+**Tetris V2** is a `Tetris` game implemented in `C++`, featuring two distinct
+`UI` implementations: one for a `console` environment and another for a
+`HUB75 64x64 LED Matrix` display.
 
 ## Configuring
 
-In the [config file](src/config/config.cpp) you can customize various parameters of the game, such as `colors`, `controls`, and `UI` settings.
+In the [config file](src/config/config.cpp) you can customize various parameters
+of the game, such as `colors`, `controls`, and `UI` settings.
 
 ## Prerequisites
 
@@ -51,8 +54,10 @@ cd ..
 ./build/src/tetris_v2
 ```
 
-> **Warning** You may need to decrease the terminal `font size` to ensure a minimum display size of `64x64`.
+> **Warning** You may need to decrease the terminal `font size` to ensure a
+> minimum display size of `64x64`.
 
 ## License
 
-This project is licensed under the `MIT` License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the `MIT` License. See the [LICENSE](LICENSE)
+file for details.
