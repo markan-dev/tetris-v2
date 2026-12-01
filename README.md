@@ -1,8 +1,8 @@
 # Tetris V2
 
-## Overview
-
 ![showcase](examples/showcase.gif)
+
+## Overview
 
 **Tetris V2** is a `Tetris` game implemented in `C++`, featuring two distinct
 `UI` implementations: one for a `console` environment and another for a
